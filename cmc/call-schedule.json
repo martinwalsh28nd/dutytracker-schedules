@@ -1,6 +1,6 @@
 {
   "hospital": "CMC",
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-02",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -1522,7 +1522,7 @@
       "dow": "Tue",
       "intern": "Mehdiyar",
       "intermediate": "Gokhale",
-      "chief": "Sumra",
+      "chief": "Walsh",
       "vacations": []
     },
     {
