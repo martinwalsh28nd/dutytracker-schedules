@@ -1,6 +1,6 @@
 {
   "hospital": "LGH",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-02",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -2295,7 +2295,7 @@
       "dow": "Mon",
       "intern": "Ferozuddin",
       "intermediate": "Salim",
-      "chief": "Smith",
+      "chief": "",
       "vacations": [
         "Keleher"
       ]
@@ -2305,7 +2305,7 @@
       "dow": "Tue",
       "intern": "Ferozuddin",
       "intermediate": "Salim",
-      "chief": "",
+      "chief": "Smith",
       "vacations": [
         "Keleher"
       ]
