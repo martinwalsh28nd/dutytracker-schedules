@@ -1,15 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-12-04",
   "days": [
     {
-      "date": "2026-11-24",
+      "date": "2026-12-08",
       "sessions": [
         {
-          "title": "Chief admin meeting",
+          "title": "Anal cancer /rectal cancer",
           "lines": [
-            "Brittany Smith PGY-5",
-            "Teddy Rogozinski PGY-5"
+            "Dr. Thill"
           ],
           "start": "07:00",
           "end": "08:00",
@@ -19,11 +18,25 @@
           ]
         },
         {
-          "title": "Admin time for 2-5’s",
+          "title": "Brief 10min talk by im chief/ journal club to begin after",
           "lines": [
-            "Please take this time to log cases, check your work hours and get a flu shot (if needed)"
+            "Allie Isabelli Im Chief",
+            "Dr. Thill -Jc"
           ],
           "start": "08:00",
+          "end": "09:00",
+          "rooms": [
+            "LGH Johnson Aud",
+            "CMC Robert Stein"
+          ]
+        },
+        {
+          "title": "Clinical correlations",
+          "lines": [
+            "Abi Chandrakumaran PGY-4",
+            "Cody Russell PGY-3"
+          ],
+          "start": "09:00",
           "end": "10:00",
           "rooms": [
             "LGH Johnson Aud",
@@ -31,7 +44,7 @@
           ]
         }
       ],
-      "join": "xce1HBdkkBTxVN6K9JkT2VvvTkji+JKxWDqhnH43qzVlzfLZ2E0v99RH75KcUim5r6p9xqcXynIsMOufd6Q7GuuWsqV9ovCBEZCzVoE3aqKA/i9xXXjZPLAehsA5g9xjbVB+cjWB5Hbh5kUm/AczVrZK6w7shE9JDw4Xc8qWorgOlay/kvw2VLZQTuu0VYO7NUQ+Q052XnBqlxADafpmcMT+UR0bCFzycKzFC8SVWrmCj54nlaPUWWqd6egWc7ic+Toz9IakTu+m5flm0cMpQem/SMjB/ci7zftb0mVTwIMazV8V3qve+zUkYzRHLtBGBzaEMVL1omrlVGeVnCRaSK4xh8yBFeoKSg5WmrIGzg=="
+      "join": "vNi7/o2kzWj2VofxxyyCha8nk5UXnfO0+wOyCbAvcbwZYdbNo+M+TCm+iFAN9dqDSTmJwa6ksbgs301QfIXYTbeu6t4IJ3ylxLFSB+vBlQDTUsrr+v1pZFWkQXwocgEFxTe8sPRhu44H7JpYAxFeQrjb5f3bbKM6GOgJyw2ZcWT/hNpn3tVMw+hPOjHa0UWLNt97wqAX4DQ3KP8SmD5hzVljQTEYpiKp/1entyVnMTm3UIyjDg0ubRpz7ldzK5JjPt1lBquRZd7VlicaVH8Sh+fF8mViAa6MOryYQkul+lX+lRdf50GbaTA5nD4aBWFLIf5Z6TLrubZHOnYJ5CKjxwhAGQrt7GyqT1BNzv+jtA=="
     }
   ]
 }
