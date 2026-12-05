@@ -1,6 +1,6 @@
 {
   "hospital": "LGH",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-05",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -1695,7 +1695,7 @@
       "dow": "Wed",
       "intern": "Rodriguez",
       "intermediate": "White",
-      "chief": "Obiakor",
+      "chief": "Pekarek",
       "vacations": [
         "Sumra"
       ]
@@ -1705,7 +1705,7 @@
       "dow": "Thu",
       "intern": "Rodriguez",
       "intermediate": "White",
-      "chief": "Pekarek",
+      "chief": "Obiakor",
       "vacations": [
         "Sumra"
       ]
@@ -1977,7 +1977,7 @@
       "dow": "Tue",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Smith",
       "vacations": []
     },
     {
@@ -1985,7 +1985,7 @@
       "dow": "Wed",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "Smith",
+      "chief": "",
       "vacations": []
     },
     {
