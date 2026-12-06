@@ -1,6 +1,6 @@
 {
   "hospital": "CMC",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-05",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -1531,7 +1531,9 @@
       "intern": "Mehdiyar",
       "intermediate": "Shabeeb",
       "chief": "Chandrakumaran (RED)",
-      "vacations": []
+      "vacations": [
+        "Alshiekh"
+      ]
     },
     {
       "date": "2026-12-03",
@@ -1539,7 +1541,9 @@
       "intern": "Mehdiyar",
       "intermediate": "Shabeeb",
       "chief": "Qureshi (BLUE)",
-      "vacations": []
+      "vacations": [
+        "Alshiekh"
+      ]
     },
     {
       "date": "2026-12-04",
@@ -1547,7 +1551,9 @@
       "intern": "Engelhardt",
       "intermediate": "Kerber",
       "chief": "Mark",
-      "vacations": []
+      "vacations": [
+        "Alshiekh"
+      ]
     },
     {
       "date": "2026-12-05",
@@ -1555,7 +1561,9 @@
       "intern": "Ferozuddin",
       "intermediate": "Enrietto",
       "chief": "Qureshi (BLUE)",
-      "vacations": []
+      "vacations": [
+        "Alshiekh"
+      ]
     },
     {
       "date": "2026-12-06",
@@ -1563,7 +1571,9 @@
       "intern": "Myint",
       "intermediate": "Shabeeb",
       "chief": "Chandrakumaran (RED)",
-      "vacations": []
+      "vacations": [
+        "Alshiekh"
+      ]
     },
     {
       "date": "2026-12-07",
@@ -1573,7 +1583,8 @@
       "chief": "Tutaj",
       "vacations": [
         "Ferozuddin",
-        "Mehdiyar"
+        "Mehdiyar",
+        "Alshiekh"
       ]
     },
     {
@@ -1584,7 +1595,8 @@
       "chief": "Walsh",
       "vacations": [
         "Ferozuddin",
-        "Mehdiyar"
+        "Mehdiyar",
+        "Alshiekh"
       ]
     },
     {
@@ -1699,7 +1711,6 @@
       "intermediate": "Kerber",
       "chief": "Qureshi (BLUE)",
       "vacations": [
-        "Mark",
         "Khan"
       ]
     },
@@ -1710,7 +1721,6 @@
       "intermediate": "Shabeeb",
       "chief": "Chandrakumaran (RED)",
       "vacations": [
-        "Mark",
         "Khan"
       ]
     },
@@ -1786,7 +1796,7 @@
       "intermediate": "Taylor",
       "chief": "Chandrakumaran (RED)",
       "vacations": [
-        "Alshiekh",
+        "Mark",
         "Enrietto",
         "Khan",
         "Hoodfar"
@@ -1799,7 +1809,7 @@
       "intermediate": "Shabeeb",
       "chief": "Qureshi (BLUE)",
       "vacations": [
-        "Alshiekh",
+        "Mark",
         "Enrietto",
         "Khan",
         "Hoodfar"
@@ -1811,9 +1821,7 @@
       "intern": "Hoodfar",
       "intermediate": "Shabeeb",
       "chief": "Tutaj",
-      "vacations": [
-        "Alshiekh"
-      ]
+      "vacations": []
     },
     {
       "date": "2026-12-29",
@@ -1821,9 +1829,7 @@
       "intern": "Hoodfar",
       "intermediate": "Shabeeb",
       "chief": "Gross",
-      "vacations": [
-        "Alshiekh"
-      ]
+      "vacations": []
     },
     {
       "date": "2026-12-30",
@@ -1831,9 +1837,7 @@
       "intern": "Hoodfar",
       "intermediate": "Shabeeb",
       "chief": "Chandrakumaran (RED)",
-      "vacations": [
-        "Alshiekh"
-      ]
+      "vacations": []
     },
     {
       "date": "2026-12-31",
@@ -1841,9 +1845,7 @@
       "intern": "Khan/Hoodfar",
       "intermediate": "Enrietto/Shabeeb",
       "chief": "Qureshi (BLUE)",
-      "vacations": [
-        "Alshiekh"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-01-01",
@@ -2747,8 +2749,7 @@
       "intermediate": "Russell",
       "chief": "Kersting (RED)",
       "vacations": [
-        "Seo",
-        "Alshiekh"
+        "Seo"
       ]
     },
     {
@@ -2758,7 +2759,7 @@
       "intermediate": "Russell",
       "chief": "Sumra",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2768,7 +2769,7 @@
       "intermediate": "Russell",
       "chief": "Kersting (RED)",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2778,7 +2779,7 @@
       "intermediate": "Russell",
       "chief": "Walsh (BLUE)",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2788,7 +2789,7 @@
       "intermediate": "Russell",
       "chief": "Kersting (RED)",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2796,9 +2797,9 @@
       "dow": "Fri",
       "intern": "Negron",
       "intermediate": "Sun",
-      "chief": "MacKay Forton",
+      "chief": "Qureshi",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2808,7 +2809,7 @@
       "intermediate": "Lenihan",
       "chief": "Kersting (RED)",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2818,7 +2819,7 @@
       "intermediate": "Russell",
       "chief": "Walsh (BLUE)",
       "vacations": [
-        "Alshiekh"
+        "MacKay Forton"
       ]
     },
     {
@@ -2826,7 +2827,7 @@
       "dow": "Mon",
       "intern": "Ferozuddin",
       "intermediate": "Russell",
-      "chief": "Qureshi",
+      "chief": "MacKay Forton",
       "vacations": [
         "Myint"
       ]
@@ -3052,9 +3053,8 @@
       "intermediate": "Russell",
       "chief": "Alshiekh",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
@@ -3064,9 +3064,8 @@
       "intermediate": "Russell",
       "chief": "Mark",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
@@ -3076,9 +3075,8 @@
       "intermediate": "Russell",
       "chief": "Walsh (BLUE)",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
@@ -3088,9 +3086,8 @@
       "intermediate": "Russell",
       "chief": "Kersting (RED)",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
@@ -3100,9 +3097,8 @@
       "intermediate": "Sun",
       "chief": "Pekarek",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
@@ -3112,9 +3108,8 @@
       "intermediate": "Lenihan",
       "chief": "Kersting (RED)",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
@@ -3124,9 +3119,8 @@
       "intermediate": "Russell",
       "chief": "Walsh (BLUE)",
       "vacations": [
-        "MacKay Forton",
-        "Qureshi",
-        "Taylor"
+        "Taylor",
+        "Qureshi"
       ]
     },
     {
