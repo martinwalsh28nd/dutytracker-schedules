@@ -1,6 +1,6 @@
 {
   "hospital": "CMC",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-14",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -1843,7 +1843,7 @@
       "date": "2026-12-31",
       "dow": "Thu",
       "intern": "Khan/Hoodfar",
-      "intermediate": "Enrietto/Shabeeb",
+      "intermediate": "Sun/Shabeeb",
       "chief": "Qureshi (BLUE)",
       "vacations": []
     },
@@ -1851,7 +1851,7 @@
       "date": "2027-01-01",
       "dow": "Fri",
       "intern": "Engelhardt",
-      "intermediate": "Sun",
+      "intermediate": "Lecointe",
       "chief": "Mark",
       "vacations": [
         "Alshiekh"
@@ -1925,7 +1925,7 @@
       "date": "2027-01-08",
       "dow": "Fri",
       "intern": "Rodriguez",
-      "intermediate": "Lecointe",
+      "intermediate": "Alrashid",
       "chief": "Rogozinski",
       "vacations": [
         "Gross",
@@ -2143,7 +2143,7 @@
     {
       "date": "2027-01-29",
       "dow": "Fri",
-      "intern": "Rodriguez",
+      "intern": "Engelhardt",
       "intermediate": "Sun",
       "chief": "Kersting",
       "vacations": []
@@ -2151,9 +2151,9 @@
     {
       "date": "2027-01-30",
       "dow": "Sat",
-      "intern": "Mehdiyar",
-      "intermediate": "Lecointe",
-      "chief": "Tutaj (BLUE)",
+      "intern": "Hoodfar/Mehdiyar",
+      "intermediate": "Shabeeb/Lecointe",
+      "chief": "Qureshi/Tutaj (BLUE)",
       "vacations": []
     },
     {
@@ -2169,7 +2169,7 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Kerber",
-      "chief": "Qureshi",
+      "chief": "Chandrakumaran",
       "vacations": [
         "Mehdiyar"
       ]
@@ -2207,8 +2207,8 @@
     {
       "date": "2027-02-05",
       "dow": "Fri",
-      "intern": "Hoodfar",
-      "intermediate": "Shabeeb",
+      "intern": "Rodriguez",
+      "intermediate": "Adams",
       "chief": "Gross",
       "vacations": [
         "Mehdiyar"
@@ -2239,7 +2239,7 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Kerber",
-      "chief": "Chandrakumaran",
+      "chief": "Qureshi",
       "vacations": [
         "Hoodfar"
       ]
@@ -2278,8 +2278,8 @@
       "date": "2027-02-12",
       "dow": "Fri",
       "intern": "Mehdiyar",
-      "intermediate": "Adams",
-      "chief": "Qureshi",
+      "intermediate": "Shabeeb",
+      "chief": "Chandrakumaran",
       "vacations": [
         "Hoodfar"
       ]
@@ -2341,7 +2341,7 @@
       "dow": "Fri",
       "intern": "Hoodfar",
       "intermediate": "Adams",
-      "chief": "Chandrakumaran",
+      "chief": "Qureshi",
       "vacations": []
     },
     {
@@ -2365,7 +2365,7 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Kerber",
-      "chief": "Qureshi",
+      "chief": "Chandrakumaran",
       "vacations": [
         "Pekarek",
         "Adams",
@@ -2377,7 +2377,7 @@
       "dow": "Tue",
       "intern": "Seo",
       "intermediate": "Kerber",
-      "chief": "Kersting",
+      "chief": "Qureshi",
       "vacations": [
         "Pekarek",
         "Adams",
@@ -2413,7 +2413,7 @@
       "dow": "Fri",
       "intern": "Rosson",
       "intermediate": "Alrashid",
-      "chief": "Chandrakumaran",
+      "chief": "Kersting",
       "vacations": [
         "Pekarek",
         "Adams",
