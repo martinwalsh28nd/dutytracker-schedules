@@ -1,6 +1,6 @@
 {
   "hospital": "CMC",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-18",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -1727,7 +1727,7 @@
     {
       "date": "2026-12-21",
       "dow": "Mon",
-      "intern": "Rodriguez",
+      "intern": "Ferozuddin",
       "intermediate": "Shabeeb",
       "chief": "Tutaj",
       "vacations": [
@@ -1753,7 +1753,7 @@
     {
       "date": "2026-12-23",
       "dow": "Wed",
-      "intern": "Ferozuddin",
+      "intern": "Rodriguez",
       "intermediate": "Shabeeb",
       "chief": "Qureshi (BLUE)",
       "vacations": [
