@@ -1,6 +1,6 @@
 {
   "hospital": "LGH",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-18",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -1843,7 +1843,7 @@
     {
       "date": "2026-12-24",
       "dow": "Thu",
-      "intern": "Seo",
+      "intern": "Negron/Seo**",
       "intermediate": "Keleher/White**",
       "chief": "Obiakor",
       "vacations": [
@@ -1885,10 +1885,9 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "Smith",
+      "chief": "Pekarek",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
@@ -1897,10 +1896,9 @@
       "dow": "Tue",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "Pekarek",
+      "chief": "Smith",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
@@ -1912,7 +1910,6 @@
       "chief": "Sumra",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
@@ -1924,31 +1921,28 @@
       "chief": "Pekarek",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
     {
       "date": "2027-01-01",
       "dow": "Fri",
-      "intern": "",
+      "intern": "Mehdiyar",
       "intermediate": "Gokhale",
-      "chief": "",
+      "chief": "Sumra",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
     {
       "date": "2027-01-02",
       "dow": "Sat",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Myint",
+      "intermediate": "Lenihan",
+      "chief": "Pekarek",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
@@ -1960,7 +1954,6 @@
       "chief": "Smith",
       "vacations": [
         "Obiakor",
-        "Gokhale",
         "Negron"
       ]
     },
@@ -1969,7 +1962,7 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Kersting",
       "vacations": []
     },
     {
@@ -1985,7 +1978,7 @@
       "dow": "Wed",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Pekarek",
       "vacations": []
     },
     {
@@ -1993,23 +1986,23 @@
       "dow": "Thu",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Obiakor",
       "vacations": []
     },
     {
       "date": "2027-01-08",
       "dow": "Fri",
-      "intern": "",
-      "intermediate": "",
+      "intern": "Negron",
+      "intermediate": "Salim",
       "chief": "Smith",
       "vacations": []
     },
     {
       "date": "2027-01-09",
       "dow": "Sat",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Mehdiyar",
+      "intermediate": "Keleher",
+      "chief": "Obiakor",
       "vacations": []
     },
     {
@@ -2017,7 +2010,7 @@
       "dow": "Sun",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Sumra",
       "vacations": []
     },
     {
@@ -2033,7 +2026,7 @@
       "dow": "Tue",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Obiakor",
       "vacations": []
     },
     {
@@ -2041,7 +2034,7 @@
       "dow": "Wed",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Kersting",
       "vacations": [
         "Smith"
       ]
@@ -2051,7 +2044,7 @@
       "dow": "Thu",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Pekarek",
       "vacations": [
         "Smith"
       ]
@@ -2059,9 +2052,9 @@
     {
       "date": "2027-01-15",
       "dow": "Fri",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Myint",
+      "intermediate": "LaVigne",
+      "chief": "Sumra",
       "vacations": [
         "Smith"
       ]
@@ -2069,9 +2062,9 @@
     {
       "date": "2027-01-16",
       "dow": "Sat",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Negron",
+      "intermediate": "Russell",
+      "chief": "Kersting",
       "vacations": [
         "Smith"
       ]
@@ -2081,7 +2074,7 @@
       "dow": "Sun",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Sumra",
       "vacations": [
         "Smith"
       ]
@@ -2091,7 +2084,7 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Obiakor",
       "vacations": [
         "Smith",
         "Myint"
@@ -2102,7 +2095,7 @@
       "dow": "Tue",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Kersting",
       "vacations": [
         "Smith",
         "Myint"
@@ -2113,7 +2106,7 @@
       "dow": "Wed",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Pekarek",
       "vacations": [
         "Smith",
         "Kersting",
@@ -2125,7 +2118,7 @@
       "dow": "Thu",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Alshiekh",
       "vacations": [
         "Walsh",
         "Myint"
@@ -2134,9 +2127,9 @@
     {
       "date": "2027-01-22",
       "dow": "Fri",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Negron",
+      "intermediate": "Gokhale",
+      "chief": "Sumra",
       "vacations": [
         "Walsh",
         "Myint"
@@ -2145,9 +2138,9 @@
     {
       "date": "2027-01-23",
       "dow": "Sat",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Mehdiyar",
+      "intermediate": "Taylor",
+      "chief": "Rogozinski",
       "vacations": [
         "Walsh",
         "Myint"
@@ -2158,7 +2151,7 @@
       "dow": "Sun",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Alshiekh",
       "vacations": [
         "Walsh",
         "Myint"
@@ -2169,7 +2162,7 @@
       "dow": "Mon",
       "intern": "Ferozuddin",
       "intermediate": "Enrietto",
-      "chief": "Smith",
+      "chief": "Sumra",
       "vacations": []
     },
     {
@@ -2177,7 +2170,7 @@
       "dow": "Tue",
       "intern": "Ferozuddin",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Smith",
       "vacations": []
     },
     {
@@ -2185,7 +2178,7 @@
       "dow": "Wed",
       "intern": "Ferozuddin",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Rogozinski",
       "vacations": []
     },
     {
@@ -2193,23 +2186,23 @@
       "dow": "Thu",
       "intern": "Ferozuddin",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Smith",
       "vacations": []
     },
     {
       "date": "2027-01-29",
       "dow": "Fri",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Myint",
+      "intermediate": "LaVigne",
+      "chief": "Sumra",
       "vacations": []
     },
     {
       "date": "2027-01-30",
       "dow": "Sat",
-      "intern": "",
-      "intermediate": "",
-      "chief": "",
+      "intern": "Khan/Negron (after test)",
+      "intermediate": "Salim/Adams (after test)",
+      "chief": "Alshiekh",
       "vacations": []
     },
     {
@@ -2217,7 +2210,7 @@
       "dow": "Sun",
       "intern": "Ferozuddin",
       "intermediate": "Enrietto",
-      "chief": "",
+      "chief": "Walsh",
       "vacations": []
     },
     {
@@ -2227,7 +2220,8 @@
       "intermediate": "Enrietto",
       "chief": "",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2237,7 +2231,8 @@
       "intermediate": "Enrietto",
       "chief": "",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2247,7 +2242,8 @@
       "intermediate": "Enrietto",
       "chief": "",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2257,7 +2253,8 @@
       "intermediate": "Enrietto",
       "chief": "",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2267,7 +2264,8 @@
       "intermediate": "",
       "chief": "Smith",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2277,7 +2275,8 @@
       "intermediate": "",
       "chief": "",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2287,7 +2286,8 @@
       "intermediate": "Enrietto",
       "chief": "",
       "vacations": [
-        "Taylor"
+        "Taylor",
+        "Rogozinski"
       ]
     },
     {
@@ -2879,7 +2879,7 @@
       "dow": "Tue",
       "intern": "Engelhardt",
       "intermediate": "Lecointe",
-      "chief": "",
+      "chief": "Smith",
       "vacations": [
         "Chandrakumaran",
         "Rosson"
@@ -2890,7 +2890,7 @@
       "dow": "Wed",
       "intern": "Engelhardt",
       "intermediate": "Lecointe",
-      "chief": "Smith",
+      "chief": "",
       "vacations": [
         "Chandrakumaran",
         "Rosson"
