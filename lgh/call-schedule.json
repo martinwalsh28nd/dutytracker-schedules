@@ -1,6 +1,6 @@
 {
   "hospital": "LGH",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-22",
   "schedule": [
     {
       "date": "2026-06-25",
@@ -2074,7 +2074,7 @@
       "dow": "Sun",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "Sumra",
+      "chief": "Obiakor",
       "vacations": [
         "Smith"
       ]
@@ -2084,7 +2084,7 @@
       "dow": "Mon",
       "intern": "Seo",
       "intermediate": "Enrietto",
-      "chief": "Obiakor",
+      "chief": "Sumra",
       "vacations": [
         "Smith",
         "Myint"
@@ -2366,9 +2366,7 @@
       "intern": "Ferozuddin",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-16",
@@ -2376,9 +2374,7 @@
       "intern": "Ferozuddin",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-17",
@@ -2386,9 +2382,7 @@
       "intern": "Ferozuddin",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-18",
@@ -2396,9 +2390,7 @@
       "intern": "Ferozuddin",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-19",
@@ -2406,9 +2398,7 @@
       "intern": "",
       "intermediate": "",
       "chief": "",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-20",
@@ -2416,9 +2406,7 @@
       "intern": "",
       "intermediate": "",
       "chief": "",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-21",
@@ -2426,9 +2414,7 @@
       "intern": "Ferozuddin",
       "intermediate": "Salim",
       "chief": "Smith",
-      "vacations": [
-        "MacKay Forton"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-02-22",
@@ -2576,9 +2562,7 @@
       "intern": "Myint",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-09",
@@ -2586,9 +2570,7 @@
       "intern": "Myint",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-10",
@@ -2596,9 +2578,7 @@
       "intern": "Myint",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-11",
@@ -2606,9 +2586,7 @@
       "intern": "Myint",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-12",
@@ -2616,9 +2594,7 @@
       "intern": "",
       "intermediate": "",
       "chief": "",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-13",
@@ -2626,9 +2602,7 @@
       "intern": "",
       "intermediate": "",
       "chief": "Smith",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-14",
@@ -2636,19 +2610,16 @@
       "intern": "Myint",
       "intermediate": "Salim",
       "chief": "",
-      "vacations": [
-        "Ngauv"
-      ]
+      "vacations": []
     },
     {
       "date": "2027-03-15",
       "dow": "Mon",
       "intern": "Myint",
       "intermediate": "Salim",
-      "chief": "",
+      "chief": "Smith",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2658,8 +2629,7 @@
       "intermediate": "Salim",
       "chief": "",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2667,10 +2637,9 @@
       "dow": "Wed",
       "intern": "Myint",
       "intermediate": "Salim",
-      "chief": "Smith",
+      "chief": "",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2678,10 +2647,9 @@
       "dow": "Thu",
       "intern": "Myint",
       "intermediate": "Salim",
-      "chief": "",
+      "chief": "Smith",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2691,8 +2659,7 @@
       "intermediate": "",
       "chief": "",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2702,8 +2669,7 @@
       "intermediate": "",
       "chief": "",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2713,8 +2679,7 @@
       "intermediate": "Salim",
       "chief": "",
       "vacations": [
-        "Lecointe",
-        "Negron"
+        "Lecointe"
       ]
     },
     {
@@ -2752,7 +2717,7 @@
       "dow": "Thu",
       "intern": "Myint",
       "intermediate": "Salim",
-      "chief": "Smith",
+      "chief": "",
       "vacations": [
         "Gross"
       ]
@@ -2901,7 +2866,7 @@
       "dow": "Thu",
       "intern": "Engelhardt",
       "intermediate": "Lecointe",
-      "chief": "",
+      "chief": "Smith",
       "vacations": [
         "Chandrakumaran",
         "Rosson"
